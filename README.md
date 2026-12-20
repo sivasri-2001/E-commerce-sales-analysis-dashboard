@@ -55,3 +55,6 @@ The analysis was used to prepare recommendations around discount control, produc
 The project PDF report and dashboard screenshots can be uploaded to this repository as supporting documentation.
 
 ---
+## Connect
+
+[LinkedIn – Sivasrinithi J](https://www.linkedin.com/in/siva-srinithi-j-29a530388)
